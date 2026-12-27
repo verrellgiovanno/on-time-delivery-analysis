@@ -2,7 +2,7 @@
 
 > Note: Kirim Cepat is a fictional company and the data is synthetic.
 
-Kirim Cepat, a last-mile delivery startup, saw its on-time rate drop in one city between June and August 2026. This project checks whether the drop is real or normal weekly variation, finds where it comes from, and recommends what to do.
+Kirim Cepat is a last-mile delivery startup. Over the last quarter, the on-time delivery rate dropped in one operating city, but it is not yet clear whether this is a real shift or normal weekly noise. Management wants a defensible read before acting (switching courier partners, adding fleet, etc.).
 
 ## Result
 
