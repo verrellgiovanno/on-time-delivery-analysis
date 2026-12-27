@@ -1,5 +1,7 @@
 # On-time delivery analysis
 
+> Note: Kirim Cepat is a fictional company and the data is synthetic.
+
 Kirim Cepat, a last-mile delivery startup, saw its on-time rate drop in one city between June and August 2026. This project checks whether the drop is real or normal weekly variation, finds where it comes from, and recommends what to do.
 
 ## Result
